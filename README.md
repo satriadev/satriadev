@@ -69,3 +69,14 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
 </p>
+
+### 🏆 Competitive Programming Lover
+
+<p align="center">
+  <a href="https://leetcode.com/satriadev">
+    <img src="https://leetcard.jacoblin.cool/satriadev?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+  <a href="https://codeforces.com/profile/satriaMhtm">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=satriaMhtm&theme=dark" alt="Codeforces Stats" />
+  </a>
+</p>
